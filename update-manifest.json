@@ -1,6 +1,6 @@
 {
-  "version": "1.3.2",
-  "url": "https://github.com/Linekerca/xero-replacement/releases/download/v1.3.2/XeroReplacement-Update-1.3.2.exe",
-  "sha256": "bccc56e77585d4067070c7ca7871e8faffc35211446773ca367bd0fc3743256a",
-  "notes": "v1.3.2: signed account balances (+/-), no Dr/Cr labels, all 3 books. Program-only update, no books data, your data is kept."
+  "version": "1.3.3",
+  "url": "https://github.com/Linekerca/xero-replacement/releases/download/v1.3.3/XeroReplacement-Update-1.3.3.exe",
+  "sha256": "c439b92f7422cfee2c6ce186c9c15e7dd0e7e6640f0b62824cf8b28ef280398f",
+  "notes": "v1.3.3: natural sign balances: revenue, mortgage, shares positive, only abnormal negative, all 3 books. Program-only update, no books data, your data is kept."
 }
